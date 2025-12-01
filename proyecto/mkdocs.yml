@@ -1,0 +1,28 @@
+site_name: Mi proyecto DAW
+
+nav:
+  - Principal: index.md
+  - Acerca de: about.md
+  
+theme: 
+  name: material
+  palette:
+      - scheme: default
+        primary: green
+        toggle:
+          icon: material/brightness-7 
+          name: Switch to dark mode
+
+      - scheme: slate
+        primary: green
+        toggle:
+          icon: material/brightness-3
+          name: Switch to light mode
+
+  font: roboto
+  language: es
+  features:
+    - navigation.footer
+    - navigation.tabs
+
+copyright: Copyright &copy; 2025 Rubén Sánchez Galera DAW 2º
